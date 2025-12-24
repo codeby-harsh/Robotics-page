@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+  padding: 0;
+}
+.navbar {
+    background-image: url(topsec.png);
+    display: flex;
+    align-items: center;
+    border: 3px;
+    box-shadow:0 0 9px rgb(20, 60, 124);
+    padding: 8px;
+}
+
+
+.menu {
+    margin-left: auto;
+    display: flex;
+    gap: 1em;
+}
+
+h4 {
+    color: white;
+    text-align: center;
+    font-size: larger;
+}
+h1{
+  font-family: "Rubik Glitch", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+}
+
+.logo {
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+    color: #cef2fe;
+    font-size: larger;
+}
+
+.menu a {
+   padding-right: 8px;
+}
+
+.menu a:hover{
+    border: 1px;
+    box-shadow: 0 0 5px rgb(46, 47, 48);
+    font-weight: bold;
+}
+
+.social_media ul a {
+    align-content: flex-end;
+}
+
+.bgim {
+    width: 100%;
+    height: 100vh;
+    background-image: url("bgfinal.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    box-shadow: 0 0 8px rgb(133, 132, 132);
+}
+
+
+.Content h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+p {
+    color: white;
+    font-size: 25px;
+    padding: 15px;
+}
+
+.Content {
+    display: flex;
+    flex-direction: row;
+}
+
+.box {
+    border: 2px solid rgb(18, 24, 55);
+    margin-top: 3em;
+    margin-left: 10em;
+    justify-content: center;
+    height: fit-content;
+    width: fit-content;
+    box-shadow: 0 0 6px rgb(144, 148, 168);
+    border-radius: 8px;
+}
+
+div h4 {
+    color: white;
+}
+
+.box img {
+    height:18em;
+    width: 18em;
+}
+
+.box img:hover {
+    transform: scale(1.01);
+    cursor: pointer;
+}
+
+.event {
+    border: 2px solid grey ;
+    width: 90%;
+    height: fit-contents;
+    margin-top: 3em;
+    box-shadow: 0 0 6ox grey;
+    margin-left: 4.5em;
+    border-radius: 15px;
+    display: flex;
+}
+
+.even {
+    font-size: 25px;
+    color: whitesmoke;
+}
+
+.gold-line {
+  width: 92%;
+  height: 1.5px;
+  margin: 50px auto;
+  background: linear-gradient(
+    90deg,
+    rgba(255,215,0,0.1) 0%,
+    rgba(82, 197, 223, 0.9) 15%,
+    rgba(255,200,80,0.3) 30%,
+   rgba(82, 197, 223, 0.9) 45%,
+    rgba(255,180,50,0.2) 60%,
+   rgba(82, 197, 223, 0.9) 75%,
+    rgba(255,215,0,0.15) 100%
+  );
+  border-radius: 5px;
+  box-shadow:
+    0 0 6px rgba(255,215,0,0.6),
+    0 0 14px rgba(255,190,80,0.3);
+}
+
+ul li {
+    color: wheat;
+    margin-left: 2em;
+    padding-bottom: 1em;
+}
+
+.event img {
+    position: relative;
+    width: 12em;
+    height: 12em;
+    
+}
